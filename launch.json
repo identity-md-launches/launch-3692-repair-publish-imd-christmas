@@ -1,0 +1,10 @@
+{
+  "kind": "evm_contracts",
+  "contracts": [
+    {
+      "contract": "ImdChristmasTree",
+      "constructorArgs": ["$owner"]
+    }
+  ],
+  "notes": "ImdChristmasTree sets its initial owner and permanent fee beneficiary to $owner. Sales start closed and open when the owner completes configuration and calls launch()."
+}

@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "launchId": "74d579e5-eec8-4b71-9b74-fa892ef6d9d3",
+  "chainId": 11155111,
+  "sourceCommit": "24fbec684328a125d429c4deaab18f66a049dbdc",
+  "attestationHash": "8c283470e002f62c5aa5be3b2dff10aec077ff58617a169cc19077251d584528",
+  "contracts": [
+    {
+      "name": "ImdChristmasTree",
+      "address": "0xfb0c33907d902e7cc49fad5ce36b2ebc95072d6f",
+      "abiHash": "7ac76394571a8564e821682a0bc65d562371b24b491bc5788d8ab7f42aa7fe02",
+      "abiPath": "abi/ImdChristmasTree.json"
+    }
+  ],
+  "assets": [
+    {
+      "path": "abi/ImdChristmasTree.json",
+      "sha256": "9891ef4a156fb9eea0e45f3ee051f706e98e35187adc09fef23137c6832abb32"
+    },
+    {
+      "path": "assets/index-Dr5x8ny6.css",
+      "sha256": "204e08315bb637a4ed0875fcfa31cbef3211b432b541c30babb5efa3d030a0ab"
+    },
+    {
+      "path": "assets/index-VzgJgj42.js",
+      "sha256": "270fd7f13316fe2acf9224b92f9257b58c9f2b64186aea9f9de24bb1cab91cc6"
+    },
+    {
+      "path": "assets/rolldown-runtime-BLXQ4ufn.js",
+      "sha256": "a48dc314a578fa826f7bf2a99d74dd7a1459021e1a723eaf44bf290ec0e676d6"
+    },
+    {
+      "path": "assets/three-JSejtSlo.js",
+      "sha256": "c1a3a9f3bb58e01a730443cf6555e6626c9933c461e9d34b6988120f5b5da135"
+    },
+    {
+      "path": "assets/vendor-CzOBdfgW.js",
+      "sha256": "597e2405631dd25b56797d2ae534450dadff8310e84c53009833e80bf40114f4"
+    },
+    {
+      "path": "favicon.svg",
+      "sha256": "6c7601d79c342ae62900ecb864fd365337cbf33b2c895bb7ba80958bcb115787"
+    },
+    {
+      "path": "index.html",
+      "sha256": "062efa91ca9048e255cb9ad142ba1cce8a8de17fd5b7e31a507366db3d68399b"
+    },
+    {
+      "path": "models/balsam-fir-lod0.bin",
+      "sha256": "c73377b75e6085f156b3dd8f06c09e1a2486d9413c4d441b788812f790ec9eb2"
+    },
+    {
+      "path": "models/balsam-fir-lod0.gltf",
+      "sha256": "87b69d784e3433b06b43dc5a8906ace017c698ad9fd1b64d494cd349be95fec5"
+    },
+    {
+      "path": "models/balsam-fir-lod1.bin",
+      "sha256": "c060e7b448a7a2968ada4d64b72fc883e973918c1849dda37b6a59b09ba94884"
+    },
+    {
+      "path": "models/balsam-fir-lod1.gltf",
+      "sha256": "091c8e61c449069c3140049cc2470a9885a3aee1d7e6c35c690b9e4c85b7d143"
+    },
+    {
+      "path": "models/fir-bark-normal.webp",
+      "sha256": "cae60ff4c63e739fb3c8b8b518a002a8b9450af6d43ace1640ef810014406da0"
+    },
+    {
+      "path": "models/fir-bark.webp",
+      "sha256": "c76a48c6ac31daec9f9c97852bb74aa96a7214c556834fca8da48d620b45ef9a"
+    },
+    {
+      "path": "models/fir-needles.webp",
+      "sha256": "f346948f3ac1791bde840ed06fb4a681ff25a02c29fb676a16ae4b664a76c3b3"
+    },
+    {
+      "path": "notices.html",
+      "sha256": "a84b2a255bfdae0b4eef1896c3779781b0188a13bc272235be72c6b92b8024b5"
+    },
+    {
+      "path": "og.png",
+      "sha256": "2b07809fd0a7793e45c22a45a9337a5824dc2aa6798e27da314848a18f4f763e"
+    },
+    {
+      "path": "slots/slots-v1.json",
+      "sha256": "e8b16598b7864600bfb8335ce697cf065409d7954572bcf8b4aa48b835aadec7"
+    }
+  ],
+  "network": {
+    "chainId": 11155111,
+    "name": "Sepolia",
+    "testnet": true,
+    "rpcUrls": [
+      "https://ethereum-sepolia-rpc.publicnode.com",
+      "https://rpc.sepolia.ethpandaops.io",
+      "https://sepolia.rpc.sentio.xyz"
+    ],
+    "explorer": "https://sepolia.etherscan.io",
+    "nativeCurrency": {
+      "name": "Sepolia Ether",
+      "symbol": "ETH",
+      "decimals": 18
+    },
+    "faucets": [
+      "https://cloud.google.com/application/web3/faucet/ethereum/sepolia",
+      "https://www.alchemy.com/faucets/ethereum-sepolia"
+    ],
+    "uniswapV4": {
+      "poolManager": "0xe03a1074c86cfedd5c142c4f04f1a1536e203543",
+      "universalRouter": "0x3a9d48ab9751398bbfa63ad67599bb04e4bdf98b",
+      "quoter": "0x61b3f2011a92d183c7dbadbda940a7555ccf9227",
+      "stateView": "0xe1dd9c3fa50edb962e442f60dfbc432e24537e4c",
+      "positionManager": "0x429ba70129df741b2ca2a85bc3a2a3328e5c09b4",
+      "permit2": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+    }
+  },
+  "walletAddChain": {
+    "chainId": "0xaa36a7",
+    "chainName": "Sepolia",
+    "rpcUrls": [
+      "https://ethereum-sepolia-rpc.publicnode.com",
+      "https://rpc.sepolia.ethpandaops.io",
+      "https://sepolia.rpc.sentio.xyz"
+    ],
+    "nativeCurrency": {
+      "name": "Sepolia Ether",
+      "symbol": "ETH",
+      "decimals": 18
+    },
+    "blockExplorerUrls": [
+      "https://sepolia.etherscan.io"
+    ]
+  }
+}

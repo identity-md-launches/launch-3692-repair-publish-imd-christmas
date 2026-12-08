@@ -1,0 +1,31 @@
+{
+  "chainId": 11155111,
+  "repoUrl": "https://github.com/identity-md-launches/launch-3683-workflow-contract-stage-context",
+  "version": 1,
+  "launchId": "74d579e5-eec8-4b71-9b74-fa892ef6d9d3",
+  "manifest": {
+    "kind": "evm_contracts",
+    "notes": "ImdChristmasTree sets its initial owner and permanent fee beneficiary to $owner. Sales start closed and open when the owner completes configuration and calls launch().",
+    "contracts": [
+      {
+        "contract": "ImdChristmasTree",
+        "constructorArgs": [
+          "$owner"
+        ]
+      }
+    ]
+  },
+  "contracts": [
+    {
+      "name": "ImdChristmasTree",
+      "txHash": "0x687c46cd08cccd75c41b62ad8fe30239e6c126189740c439eee1fec27dc28e1b",
+      "abiHash": "7ac76394571a8564e821682a0bc65d562371b24b491bc5788d8ab7f42aa7fe02",
+      "address": "0xfb0c33907d902e7cc49fad5ce36b2ebc95072d6f",
+      "blockNumber": 12288185,
+      "creationCodeHash": "8b62764002a0ef69d1c307fbbecd38382245fc191330282164c9ec3398614fe2"
+    }
+  ],
+  "sourceCommit": "24fbec684328a125d429c4deaab18f66a049dbdc",
+  "abiInstructions": "Build ABIs from this exact source commit; compare canonicalKeccak(abi) with abiHash. Verify deployed code on the stated chain before enabling transactions.",
+  "attestationHash": "8c283470e002f62c5aa5be3b2dff10aec077ff58617a169cc19077251d584528"
+}
